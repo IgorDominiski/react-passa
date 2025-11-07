@@ -1,0 +1,39 @@
+{
+  "expo": {
+    "name": "Passa a Bola",
+    "slug": "passa-a-bola",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/imgs/logo.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/imgs/logo.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#992ABB"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.passabola.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/imgs/logo.png",
+        "backgroundColor": "#992ABB"
+      },
+      "package": "com.passabola.app"
+    },
+    "web": {
+      "favicon": "./assets/imgs/logo.png",
+      "bundler": "metro",
+      "name": "Passa a Bola",
+      "shortName": "Passa a Bola",
+      "lang": "pt-BR",
+      "themeColor": "#992ABB",
+      "backgroundColor": "#FFFFFF"
+    }
+  }
+}
+

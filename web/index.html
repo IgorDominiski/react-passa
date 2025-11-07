@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Passa a Bola - A plataforma definitiva para o futebol feminino brasileiro">
+  <meta name="theme-color" content="#992ABB">
+  <title>Passa a Bola - Futebol Feminino</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+        'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+        sans-serif;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      overflow-x: hidden;
+    }
+    #root {
+      width: 100%;
+      min-height: 100vh;
+    }
+    /* Loading screen */
+    .loading {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: linear-gradient(135deg, #992ABB 0%, #781E96 100%);
+      color: white;
+      font-size: 18px;
+    }
+  </style>
+</head>
+<body>
+  <div id="root">
+    <div class="loading">
+      <div>Carregando Passa a Bola...</div>
+    </div>
+  </div>
+  <script>
+    // Polyfills para compatibilidade web
+    if (typeof global === 'undefined') {
+      var global = window;
+    }
+  </script>
+</body>
+</html>
+
